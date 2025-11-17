@@ -1,0 +1,7 @@
+{
+  "name": "Aplikasi Presensi Magang",
+  "description": "Aplikasi presensi untuk siswa magang di kantor pertanahan, dilengkapi dengan panel admin, laporan, dan dasbor pemantauan berbasis AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
